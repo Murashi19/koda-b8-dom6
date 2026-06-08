@@ -1,0 +1,52 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+.container-glass {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1rem;
+	width: 550px;
+	height: 175px;
+}
+
+.glass {
+	display: flex;
+	justify-content: center;
+	align-items: end;
+	width: 100%;
+	height: 100%;
+	border: 1px solid #000;
+	backdrop-filter: blur(10px);
+	border-radius: 0 0 3rem 3rem;
+	box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+}
+
+.glass div {
+	width: 100%;
+	border-radius: 0 0 3rem 3rem;
+	font-size: 1.5rem;
+	color: white;
+	font-weight: 800;
+	padding-top: 3rem;
+	text-align: center;
+}
+
+.coffee {
+	height: 75%;
+	background-color: #412d15;
+}
+
+.tea {
+	height: 75%;
+	background-color: #ecb65f;
+}
